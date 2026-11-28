@@ -1,9 +1,9 @@
 # ============================================================
 # Ryukyou full config (rules embedded, no HTTP rule-providers)
-# yaml_version: Kyous-20261127
-# rules_version: clash-rules@20261127
-# generated_utc: 2026-11-27T23:53:03.093001+00:00
-# notes: docs/KYOS_NOTES_20261127.md
+# yaml_version: Kyous-20261128
+# rules_version: clash-rules@20261128
+# generated_utc: 2026-11-28T22:21:49.826733+00:00
+# notes: docs/KYOS_NOTES_20261128.md
 # ============================================================
 mixed-port: 7890
 allow-lan: true
