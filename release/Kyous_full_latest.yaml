@@ -1,9 +1,9 @@
 # ============================================================
 # Ryukyou full config (rules embedded, no HTTP rule-providers)
-# yaml_version: Kyous-20261204
-# rules_version: clash-rules@20261204
-# generated_utc: 2026-12-04T22:57:58.313892+00:00
-# notes: docs/KYOS_NOTES_20261204.md
+# yaml_version: Kyous-20261205
+# rules_version: clash-rules@20261205
+# generated_utc: 2026-12-05T22:34:54.268018+00:00
+# notes: docs/KYOS_NOTES_20261205.md
 # ============================================================
 mixed-port: 7890
 allow-lan: true
@@ -2698,6 +2698,7 @@ rule-providers:
       - DOMAIN-SUFFIX,generativeai.google
       - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
       - DOMAIN-SUFFIX,apis.google.com
+      - DOMAIN-SUFFIX,aistudio.google.com
       - DOMAIN-KEYWORD,colab
       - DOMAIN-KEYWORD,developerprofiles
       - DOMAIN-KEYWORD,generativelanguage
@@ -6285,7 +6286,7 @@ rule-providers:
       - +.255.255.255.255.in-addr.arpa
       - +.8.b.d.0.1.0.0.2.ip6.arpa
       - +.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
-# stats: {'SteamCN': 17, 'Steam': 69, 'Download': 34, 'Lan': 142, 'Lan_CN': 766, 'China': 30, 'Apple': 33, 'ChinaMedia': 411, 'Bilibili': 129, 'Firefox': 25, 'Microsoft': 670, 'OneDrive': 18, 'GPT_AI': 112, 'Google': 701, 'GoogleDrive': 6, 'Github': 31, 'Developer': 70, 'Telegram': 46, 'YouTube': 183, 'Netflix': 38, 'Bahamut': 7, 'GlobalMedia': 953, 'Twitter': 33, 'media_sites': 1333}
+# stats: {'SteamCN': 17, 'Steam': 69, 'Download': 34, 'Lan': 142, 'Lan_CN': 766, 'China': 30, 'Apple': 33, 'ChinaMedia': 411, 'Bilibili': 129, 'Firefox': 25, 'Microsoft': 670, 'OneDrive': 18, 'GPT_AI': 113, 'Google': 701, 'GoogleDrive': 6, 'Github': 31, 'Developer': 70, 'Telegram': 46, 'YouTube': 183, 'Netflix': 38, 'Bahamut': 7, 'GlobalMedia': 953, 'Twitter': 33, 'media_sites': 1333}
 # skipped binary: adblock.mrs category-ai.mrs
 
 rules:
