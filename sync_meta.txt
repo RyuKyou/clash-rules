@@ -1,4 +1,4 @@
-updated=2026-12-12T08:00:03.926510+00:00
+updated=2026-12-13T06:12:59.052702+00:00
 ok=27
 fail=0
 
@@ -28,7 +28,7 @@ Lan.yaml	5240	1f5e514d59e5	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/io
 Lan_CN.yaml	24308	2942801856bc	classical	https://cdn.jsdelivr.net/gh/tanmoumou252/NSFWruleset/Lan_CN.yaml
 Firefox.yaml	1017	4a534e084342	classical	https://cdn.jsdelivr.net/gh/tanmoumou252/firefoxruleset/Firefox.yaml
 GPT_AI.yaml	4068	619a49997752	classical	https://cdn.jsdelivr.net/gh/tanmoumou252/NSFWruleset/GPT_AI.yaml
-category-ai.mrs	2465	d4fe8dce7952	domain	https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ai-!cn.mrs
+category-ai.mrs	2547	4ee34a3315d4	domain	https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ai-!cn.mrs
 NSFW.yaml	6508	17721743a8de	classical	https://cdn.jsdelivr.net/gh/tanmoumou252/NSFWruleset/NSFW.yaml
 
 # failures
