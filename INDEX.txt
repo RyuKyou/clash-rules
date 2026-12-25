@@ -1,5 +1,5 @@
 # Ryukyou clash-rules mirror
-# updated: 2026-12-24T20:59:21.535967+00:00
+# updated: 2026-12-25T21:04:28.817753+00:00
 # success: 27  failed: 0
 
 # Local raw URL pattern:
