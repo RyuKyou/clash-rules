@@ -1,34 +1,34 @@
-updated=2026-12-26T19:54:16.647044+00:00
-ok=27
-fail=0
+updated=2026-12-27T20:19:29.157308+00:00
+ok=1
+fail=26
 
 # name	size	sha12	behavior	upstream
 adblock.mrs	2301562	aa5024c45422	domain	https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmihomo.mrs
-private.yaml	3543	f20b46983ebd	domain	https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/private.txt
-China.yaml	1062	51c5809d65d1	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/China/China.yaml
-Apple.yaml	1239	5baf78e9a498	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Apple/Apple.yaml
-ChinaMedia.yaml	14170	a3d033573555	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/ChinaMedia/ChinaMedia.yaml
-Bilibili.yaml	5084	fba635689995	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/BiliBili/BiliBili.yaml
-Google.yaml	22654	dfb4bf0a0095	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Google/Google.yaml
-GoogleDrive.yaml	403	6f83ad7099bf	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/GoogleDrive/GoogleDrive.yaml
-Microsoft.yaml	23208	a289a1d52394	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Microsoft/Microsoft.yaml
-OneDrive.yaml	816	6f5902a52d1a	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/OneDrive/OneDrive.yaml
-Github.yaml	1250	a2641ce2f108	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/GitHub/GitHub.yaml
-Telegram.yaml	1590	e78efc3f1806	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Telegram/Telegram.yaml
-YouTube.yaml	5935	2f84cc9d35c8	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/YouTube/YouTube.yaml
-Netflix.yaml	1607	cfb49b76fabc	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Netflix/Netflix.yaml
-Bahamut.yaml	390	5194da93d0b6	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Bahamut/Bahamut.yaml
-GlobalMedia.yaml	27690	c284b0870abf	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/GlobalMedia/GlobalMedia.yaml
-Twitter.yaml	1191	67c46c3988da	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script/rule/Clash/Twitter/Twitter.yaml
-Steam.yaml	2724	5b5096fafff8	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Steam/Steam.yaml
-SteamCN.yaml	739	9001a2924678	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/SteamCN/SteamCN.yaml
-Developer.yaml	2614	3763d2387fcc	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Developer/Developer.yaml
-Download.yaml	1196	69d90c133c2f	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Download/Download.yaml
-Lan.yaml	5240	1f5e514d59e5	classical	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Lan/Lan.yaml
-Lan_CN.yaml	24308	2942801856bc	classical	https://cdn.jsdelivr.net/gh/tanmoumou252/NSFWruleset/Lan_CN.yaml
-Firefox.yaml	1017	4a534e084342	classical	https://cdn.jsdelivr.net/gh/tanmoumou252/firefoxruleset/Firefox.yaml
-GPT_AI.yaml	4068	619a49997752	classical	https://cdn.jsdelivr.net/gh/tanmoumou252/NSFWruleset/GPT_AI.yaml
-category-ai.mrs	2667	6662d741d057	domain	https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ai-!cn.mrs
-NSFW.yaml	6508	17721743a8de	classical	https://cdn.jsdelivr.net/gh/tanmoumou252/NSFWruleset/NSFW.yaml
 
 # failures
+private.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/private.txt	https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/private.txt
+China.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/China/China.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/China/China.yaml
+Apple.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Apple/Apple.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Apple/Apple.yaml
+ChinaMedia.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/ChinaMedia/ChinaMedia.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/ChinaMedia/ChinaMedia.yaml
+Bilibili.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/BiliBili/BiliBili.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/BiliBili/BiliBili.yaml
+Google.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Google/Google.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Google/Google.yaml
+GoogleDrive.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/GoogleDrive/GoogleDrive.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/GoogleDrive/GoogleDrive.yaml
+Microsoft.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Microsoft/Microsoft.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Microsoft/Microsoft.yaml
+OneDrive.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/OneDrive/OneDrive.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/OneDrive/OneDrive.yaml
+Github.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/GitHub/GitHub.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/GitHub/GitHub.yaml
+Telegram.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Telegram/Telegram.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Telegram/Telegram.yaml
+YouTube.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/YouTube/YouTube.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/YouTube/YouTube.yaml
+Netflix.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Netflix/Netflix.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Netflix/Netflix.yaml
+Bahamut.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Bahamut/Bahamut.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Bahamut/Bahamut.yaml
+GlobalMedia.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/GlobalMedia/GlobalMedia.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/GlobalMedia/GlobalMedia.yaml
+Twitter.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script/rule/Clash/Twitter/Twitter.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script/rule/Clash/Twitter/Twitter.yaml
+Steam.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Steam/Steam.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Steam/Steam.yaml
+SteamCN.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/SteamCN/SteamCN.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/SteamCN/SteamCN.yaml
+Developer.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Developer/Developer.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Developer/Developer.yaml
+Download.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Download/Download.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Download/Download.yaml
+Lan.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Lan/Lan.yaml	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Lan/Lan.yaml
+Lan_CN.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/tanmoumou252/NSFWruleset/Lan_CN.yaml	https://cdn.jsdelivr.net/gh/tanmoumou252/NSFWruleset/Lan_CN.yaml
+Firefox.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/tanmoumou252/firefoxruleset/Firefox.yaml	https://cdn.jsdelivr.net/gh/tanmoumou252/firefoxruleset/Firefox.yaml
+GPT_AI.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/tanmoumou252/NSFWruleset/GPT_AI.yaml	https://cdn.jsdelivr.net/gh/tanmoumou252/NSFWruleset/GPT_AI.yaml
+category-ai.mrs	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ai-!cn.mrs	https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ai-!cn.mrs
+NSFW.yaml	FAIL	403 Client Error: Forbidden for url: https://cdn.jsdelivr.net/gh/tanmoumou252/NSFWruleset/NSFW.yaml	https://cdn.jsdelivr.net/gh/tanmoumou252/NSFWruleset/NSFW.yaml
