@@ -1,4 +1,4 @@
-# UPDATED: 2025-10-22
+# UPDATED: 2027-01-01
 
 payload:
 #Alist
@@ -581,6 +581,7 @@ payload:
   - DOMAIN-SUFFIX,coolapkmarket.com
   - DOMAIN-SUFFIX,csdn.net
   - DOMAIN-SUFFIX,ctrip.com
+  - DOMAIN-SUFFIX,coderabbit.ai
   - DOMAIN-SUFFIX,dangdang.com
   - DOMAIN-SUFFIX,dfcfw.com
   - DOMAIN-SUFFIX,dianping.com
